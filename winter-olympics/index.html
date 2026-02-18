@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Winter Olympics Student Research Project</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    :root { --accent: #0081C8; }
+    .intro-section p { margin-bottom: .8rem; }
+    .how-to { counter-reset: steps; list-style: none; }
+    .how-to li { counter-increment: steps; padding: .6rem 0 .6rem 2.5rem; position: relative; border-bottom: 1px solid rgba(255,255,255,.2); }
+    .how-to li::before { content: counter(steps); position: absolute; left: 0; top: .6rem; background: rgba(255,255,255,.25); color: #fff; width: 1.6rem; height: 1.6rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: .78rem; font-weight: 700; }
+    .how-to li:last-child { border-bottom: none; }
+    .topics-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: .8rem; margin-top: .8rem; }
+    .topic-pill { background: var(--bg-light); border-radius: 8px; padding: .7rem 1rem; font-size: .9rem; border-left: 3px solid var(--accent); }
+  </style>
+</head>
+<body>
+
+<header>
+  <span class="flag-emoji">🏔️</span>
+  <h1>Winter Olympics Research Project</h1>
+  <p class="subtitle">Explore the history, athletes, and achievements of 11 competing nations</p>
+  <div class="rings">
+    <span class="ring ring-blue"></span>
+    <span class="ring ring-yellow"></span>
+    <span class="ring ring-black"></span>
+    <span class="ring ring-green"></span>
+    <span class="ring ring-red"></span>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html" class="home">Home</a>
+  <a href="austria.html">🇦🇹 Austria</a>
+  <a href="canada.html">🇨🇦 Canada</a>
+  <a href="finland.html">🇫🇮 Finland</a>
+  <a href="france.html">🇫🇷 France</a>
+  <a href="great-britain.html">🇬🇧 Great Britain</a>
+  <a href="hungary.html">🇭🇺 Hungary</a>
+  <a href="italy.html">🇮🇹 Italy</a>
+  <a href="norway.html">🇳🇴 Norway</a>
+  <a href="poland.html">🇵🇱 Poland</a>
+  <a href="sweden.html">🇸🇪 Sweden</a>
+  <a href="switzerland.html">🇨🇭 Switzerland</a>
+</nav>
+
+<main>
+
+  <!-- Intro -->
+  <div class="intro-box">
+    <h2>Welcome, Winter Olympians!</h2>
+    <div class="intro-section">
+      <p>The Winter Olympics is one of the world's greatest sporting events, bringing together elite athletes from across the globe to compete in snow and ice sports. First held in <strong>Chamonix, France in 1924</strong>, the Winter Games have grown from 16 nations to more than 90 countries participating today.</p>
+      <p>Use this site to research your assigned country. Each country page contains historical data, notable athletes, popular sports, fun facts, and guided research questions to help you complete your project.</p>
+    </div>
+    <ol class="how-to">
+      <li>Click your assigned country below (or in the navigation bar above).</li>
+      <li>Read each section carefully and take notes.</li>
+      <li>Use the <strong>Research Questions</strong> section at the bottom of each page as a guide for your written report or presentation.</li>
+      <li>Explore the additional sources listed on each page for deeper research.</li>
+    </ol>
+  </div>
+
+  <!-- Topics covered -->
+  <div class="card">
+    <h2>📚 Topics Covered on Each Country Page</h2>
+    <div class="topics-grid">
+      <div class="topic-pill">🌍 Country Overview</div>
+      <div class="topic-pill">🏅 Olympic History</div>
+      <div class="topic-pill">🥇 Medal Counts</div>
+      <div class="topic-pill">🌟 Notable Athletes</div>
+      <div class="topic-pill">⛷️ Top Winter Sports</div>
+      <div class="topic-pill">🏟️ Hosted Games</div>
+      <div class="topic-pill">❄️ Fun Facts</div>
+      <div class="topic-pill">❓ Research Questions</div>
+      <div class="topic-pill">🔗 Further Reading</div>
+    </div>
+  </div>
+
+  <!-- Country Grid -->
+  <div class="card">
+    <h2>🗺️ Select a Country</h2>
+    <div class="country-grid">
+      <a class="country-tile" href="austria.html">
+        <span class="tile-flag">🇦🇹</span>
+        <div class="tile-name">Austria</div>
+        <div class="tile-medals">~233 all-time medals</div>
+      </a>
+      <a class="country-tile" href="canada.html">
+        <span class="tile-flag">🇨🇦</span>
+        <div class="tile-name">Canada</div>
+        <div class="tile-medals">~200 all-time medals</div>
+      </a>
+      <a class="country-tile" href="finland.html">
+        <span class="tile-flag">🇫🇮</span>
+        <div class="tile-name">Finland</div>
+        <div class="tile-medals">~167 all-time medals</div>
+      </a>
+      <a class="country-tile" href="france.html">
+        <span class="tile-flag">🇫🇷</span>
+        <div class="tile-name">France</div>
+        <div class="tile-medals">~123 all-time medals</div>
+      </a>
+      <a class="country-tile" href="great-britain.html">
+        <span class="tile-flag">🇬🇧</span>
+        <div class="tile-name">Great Britain</div>
+        <div class="tile-medals">~22 all-time medals</div>
+      </a>
+      <a class="country-tile" href="hungary.html">
+        <span class="tile-flag">🇭🇺</span>
+        <div class="tile-name">Hungary</div>
+        <div class="tile-medals">~6 all-time medals</div>
+      </a>
+      <a class="country-tile" href="italy.html">
+        <span class="tile-flag">🇮🇹</span>
+        <div class="tile-name">Italy</div>
+        <div class="tile-medals">~124 all-time medals</div>
+      </a>
+      <a class="country-tile" href="norway.html">
+        <span class="tile-flag">🇳🇴</span>
+        <div class="tile-name">Norway</div>
+        <div class="tile-medals">~400+ all-time medals</div>
+      </a>
+      <a class="country-tile" href="poland.html">
+        <span class="tile-flag">🇵🇱</span>
+        <div class="tile-name">Poland</div>
+        <div class="tile-medals">~20 all-time medals</div>
+      </a>
+      <a class="country-tile" href="sweden.html">
+        <span class="tile-flag">🇸🇪</span>
+        <div class="tile-name">Sweden</div>
+        <div class="tile-medals">~144 all-time medals</div>
+      </a>
+      <a class="country-tile" href="switzerland.html">
+        <span class="tile-flag">🇨🇭</span>
+        <div class="tile-name">Switzerland</div>
+        <div class="tile-medals">~158 all-time medals</div>
+      </a>
+    </div>
+  </div>
+
+  <!-- Quick facts about the Winter Olympics -->
+  <div class="card">
+    <h2>⛷️ Quick Facts: The Winter Olympics</h2>
+    <ul class="fact-list">
+      <li>The first Winter Olympic Games were held in <strong>Chamonix, France</strong> in 1924.</li>
+      <li>The Winter Games are held every <strong>four years</strong> (since 1994, offset two years from the Summer Games).</li>
+      <li>Over <strong>100 nations</strong> have participated in the Winter Olympics since its founding.</li>
+      <li>Current disciplines include Alpine skiing, Biathlon, Bobsled, Cross-country skiing, Curling, Figure skating, Freestyle skiing, Ice hockey, Luge, Nordic combined, Short track speed skating, Skeleton, Ski jumping, Snowboard, and Speed skating.</li>
+      <li><strong>Norway</strong> leads all nations in all-time Winter Olympic gold medals and total medals.</li>
+      <li>The 2022 Winter Olympics were held in <strong>Beijing, China</strong> — the first city to host both Summer and Winter Olympic Games.</li>
+      <li>The <strong>2026 Winter Olympics</strong> will be held in Milan-Cortina, Italy.</li>
+    </ul>
+  </div>
+
+</main>
+
+<footer>
+  <p>Winter Olympics Student Research Project &mdash; Educational Use Only</p>
+  <p style="margin-top:.4rem">Data accurate to the <strong>2022 Beijing Winter Olympics</strong>. Medal totals are approximate and rounded.</p>
+</footer>
+
+</body>
+</html>
